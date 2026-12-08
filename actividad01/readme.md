@@ -2,6 +2,7 @@
 
 ## Integrantes
 - Gerardo Gomez Perez
+- -Alan Daniel Matuz Enríquez
 
 ## Matricula
 - 200191
